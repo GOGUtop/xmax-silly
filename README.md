@@ -81,3 +81,8 @@ JavaScriptProxy 只暴露三个无敏感数据方法：开始、完成、停止�
 ## GitHub Actions 自动编译
 
 工程已内置 `.github/workflows/build-hap.yml`。把整个项目上传到 GitHub 后，进入 Actions → Build HarmonyOS HAP → Run workflow，即可编译 HAP。首次建议使用 debug 模式。详细步骤见 `docs/GITHUB_ACTIONS_BUILD.md`。
+
+
+---
+
+见 `README-本版本说明.md` 获取本变体配置。

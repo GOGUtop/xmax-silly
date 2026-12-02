@@ -85,6 +85,15 @@ jobs:
           grep -Eq '"targetSdkVersion"[[:space:]]*:[[:space:]]*"26\.0\.0"' build-profile.json5
           grep -Eq '"modelVersion"[[:space:]]*:[[:space:]]*"26\.0\.0"' hvigor/hvigor-config.json5
 
+      - name: Fetch official SillyTavern app icon
+        shell: bash
+        run: |
+          set -euxo pipefail
+          curl -fL --retry 3 \
+            https://raw.githubusercontent.com/SillyTavern/SillyTavern/release/public/img/apple-icon-512x512.png \
+            -o AppScope/resources/base/media/app_icon.png
+          cp AppScope/resources/base/media/app_icon.png entry/src/main/resources/base/media/app_icon.png
+
       - name: Install OHPM dependencies
         shell: bash
         run: |
